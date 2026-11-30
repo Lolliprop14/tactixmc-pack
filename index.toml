@@ -61,7 +61,7 @@ metafile = true
 
 [[files]]
 file = "mods/poosaywarfare.jar"
-hash = "415a1b5f111dfaea71cb76b780f2429c8b7651691b1ef3d6ad69391cae8a3c41"
+hash = "69365d90ce91953f6105ca56ecff18ba04271eaf874cb7692db30363a6d810b8"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
